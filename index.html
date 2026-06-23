@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apresentação</title>
+  <style>
+    :root {
+      --bg: #121212;
+      --card: #1f1f1f;
+      --primary: #4f98ff;
+      --text: #f2f2f2;
+      --muted: #a8a8a8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Inter, system-ui, sans-serif;
+      line-height: 1.6;
+      background: radial-gradient(circle at top, #253b68 0%, #121212 65%);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 1.5rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: 0.08em;
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      margin-left: 1.5rem;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    .hero {
+      padding: 4rem 1.25rem 2rem;
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      gap: 2rem;
+      align-items: center;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .hero-text h1 {
+      font-size: clamp(2.5rem, 4vw, 4rem);
+      margin-bottom: 1rem;
+      max-width: 640px;
+    }
+
+    .hero-text p {
+      max-width: 560px;
+      color: var(--muted);
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.95rem 1.7rem;
+      background: var(--primary);
+      color: white;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .hero-image {
+      display: flex;
+      justify-content: center;
+    }
+
+    .hero-card {
+      width: min(100%, 420px);
+      padding: 2rem;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 28px;
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.22);
+    }
+
+    .hero-card h2 {
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+    }
+
+    .hero-card ul {
+      list-style: none;
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .hero-card li {
+      padding: 1rem;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--text);
+    }
+
+    section {
+      padding: 3rem 1.25rem;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-size: 1.05rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 1rem;
+    }
+
+    .cards {
+      display: grid;
+      gap: 1.5rem;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 24px;
+      padding: 1.75rem;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(79, 152, 255, 0.4);
+    }
+
+    .card h3 {
+      margin-bottom: 0.8rem;
+    }
+
+    .card p {
+      color: var(--muted);
+    }
+
+    footer {
+      padding: 2rem 1.25rem 3rem;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    @media (max-width: 840px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Apresentação</div>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="section-title">Bem-vindo</p>
+        <h1>Um site simples para mostrar quem você é</h1>
+        <p>Uma página limpa e moderna para apresentar seu trabalho, serviços e contatos. Ideal para portfólios pessoais e pequenas empresas.</p>
+        <a class="btn" href="#contato">Fale comigo</a>
+      </div>
+
+      <div class="hero-image">
+        <div class="hero-card">
+          <h2>Principais pontos</h2>
+          <ul>
+            <li>Design minimalista e responsivo</li>
+            <li>Mensagem clara e objetiva</li>
+            <li>Fácil de adaptar e atualizar</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <p class="section-title">Sobre</p>
+      <div class="card">
+        <h3>Apresentação pessoal</h3>
+        <p>Este site foi criado para destacar suas habilidades, objetivos e contatos de forma direta. Com uma aparência moderna, a página funciona bem em desktop e mobile.</p>
+      </div>
+    </section>
+
+    <section id="servicos">
+      <p class="section-title">Serviços</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Identidade Visual</h3>
+          <p>Criação de um visual consistente que transmite profissionalismo e confiança para sua presença online.</p>
+        </article>
+        <article class="card">
+          <h3>Desenvolvimento Web</h3>
+          <p>Sites simples, rápidos e responsivos, prontos para apresentar seus projetos e captar clientes.</p>
+        </article>
+        <article class="card">
+          <h3>Consultoria</h3>
+          <p>Orientação para definir prioridades, melhorar sua comunicação digital e fortalecer sua imagem.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato">
+      <p class="section-title">Contato</p>
+      <div class="card">
+        <h3>Vamos conversar</h3>
+        <p>Pronto para avançar no seu projeto? Envie um e-mail ou use os links abaixo para iniciar a conversa.</p>
+        <p>Email: contato@seudominio.com</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Apresentação. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
