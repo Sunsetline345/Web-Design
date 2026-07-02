@@ -39,8 +39,35 @@
     <label for="data-nasc">Data de Nascimento:</label><br>
     <input type="date" id="data-nasc" name="data-nasc">
 </p>
+ <p>
+     <label>Quais esportes e lazer você pratica? (marque quantos quiser) </label><br>   
+    <input type="checkbox" id="esp1" name="esportes" value="futebol">
+    <label for="esp1"> Futebol de Campo/Quadra</label><br>
+    <input type="checkbox" id="esp2" name="esportes" value="skate">
+    <label for="esp2"> Skate/Patins </label><br>
+    <input type="checkbox" id="esp3" name="esportes" value="tenis">
+    <label for="esp3"> Tênis </label><br>
+    <input type="checkbox" id="esp4" name="esportes" value="volei">
+    <label for="esp4"> Vôlei </label><br>
+    </p>
+    <p>
+        <input list="marca" id="marca" name="marca" placeholder="digite ou selecione...">
+        <datalist id="marca">
+            <option value="Gucci">
+            <option value="Nike">
+
+
+        </datalist>
+    </p>
+    <p>
+        <label for="instituicao">onde você foca seus estudos atualmente?</label><br>
+        <select id="instituicao" name="instituicao"></select>
+    </p>
+
+
 
     </form>
+   
 
     <input type="button">
 
