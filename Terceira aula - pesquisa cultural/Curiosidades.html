@@ -21,7 +21,7 @@
             <p><a href="Cultura.html">🔍 Pesquisa Cultural</a></p>
         </article>
         <article class="card">
-                <p><a href="Curiosidades.html">❓ Curiosidades</a></p>   
+                <p><a href="Curiosidades.html">❓ Curiosidades</a></p>  
         </article>
     </div>
         <hr>      
@@ -61,15 +61,48 @@
     </p>
     <p>
         <label for="instituicao">onde você foca seus estudos atualmente?</label><br>
-        <select id="instituicao" name="instituicao"></select>
+        <select id="instituicao" name="instituicao" >
+            <option value="">Selecione...</option>
+            <option value="universidade">Universidade</option>
+            <option value="faculdade">Faculdade</option>
+            <option value="escola">Escola</option>
+        </select>
     </p>
 
+    <p>
+        <label for="acessorios">Quais acessórios completam o seu look?</label><br>
+        <select id="acessorios" name="acessorios" multiple size="4">
+            <option value="oculos">Óculos</option>
+            <option value="relógio">Relógio</option>
+            <option value="pulseira">Pulseira</option>
+            <option value="colar">Colar</option>
+        </select>
+    
+
+    </p>
+
+    <p>
+        <label for="notaEstilo"> de 0 a 10, o quanto a moda representa sua identidade?</label><br>
+        <input type="range" id="notaEstilo" name="notaEstilo" min="0" max="10" value="5">
+        <spam>Nota selecionada: 
+            <output name="ResultadoNota" for="notaEstilo">5</output>
+        </spam>
+
+
+    </p>
+
+    <p> 
+        <button type="submit">Enviar</button><br>
+        <button type="reset">Limpar</button><br>
+
+
+    </p>
 
 
     </form>
    
 
-    <input type="button">
+    
 
 </body>
 </html>
