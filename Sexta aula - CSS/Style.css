@@ -1,0 +1,62 @@
+/* Preset básico*/
+*{ 
+    box-sizing: border-box;
+    margin: auto;
+    padding: auto;
+}
+
+/*tipografia global*/
+body{
+
+    font-family: Arial, Helvetica, sans-serif;
+    color:black;
+    line-height: 1.6;
+
+}
+.topo{
+    background:linear-gradient(90deg,rgb(107, 254, 141), black);
+    color: rgb(145, 101, 21);
+    padding:  1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.menu a{ 
+    color: #fff;
+    margin-left: 1,5rem;
+    text-decoration: none;
+
+
+}
+
+section{
+    padding: 3rem 2rem;
+    max-width: 1100px;
+    margin: auto;
+
+}
+.card{
+    background-color: aquamarine;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 08);
+
+}
+
+.rodape{
+    background-color: aquamarine;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 2rem;
+
+}
+
+@media(max-width: 600px){
+    .cards { flex-direction: column;}
+    .menu {flex-direction: column; align-items: flex-start;}
+    h1 {font-size: 2rem;}
+
+}
