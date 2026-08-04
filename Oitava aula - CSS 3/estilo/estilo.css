@@ -41,6 +41,7 @@ body{
     font-size: 2rem;
     text-align: center;
     margin-top: 20px;
+    
 }
 
 header{
@@ -110,9 +111,55 @@ header{
     justify-content: center;
     align-items: center;
     opacity: 0;
-    transition: opacity 0.3s ease-in-out;
-    
+    transition: transform 0.5s ease-in-out, opacity 0.3s ease-in-out;
+/* começa deslocado para baixo, invisível*/
+    transform: translateY(60%);
 }
+
+
 .card:hover .card-conteudo{
     opacity: 1;
+    transform: translateY(0);
+}
+
+.card-conteudo h3{
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+.card-conteudo p{
+    font-size: 0.9rem;
+    text-align: center;
+    margin-bottom: 12px;
+    opacity: 0.9;
+}
+.btn{
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #9f0a08;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: background-color 0.3s ease-in-out;
+    font-weight: bold;
+}
+.btn:hover{
+    background-color: #ff0a0a;
+}
+
+/* RESPONSIVO */
+@media (max-width: 680px){
+    .container-cards{
+        gap: 20px;
+    }
+    .card{
+        width: 220px;
+        height: 300px;
+    }
+    .card-conteudo h3{
+        font-size: 1.1rem;
+    }
+    .card-conteudo p{
+        font-size: 0.8rem;
+    }
 }
