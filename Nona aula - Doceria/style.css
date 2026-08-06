@@ -1,0 +1,104 @@
+/*Variáveis CSS(:root) centralizam valores usados em varias partes do site. basta trocar aqui para mudar em todo o CSS de uma vez só*/
+:root {
+  --cor-principal: #ff6b6b;
+  --cor-principal-escuro: #ff4c4c;
+  --cor-secundaria: #4ecdc4;
+  --cor-texto: #333;
+  --cor-fundo: #f8e9b2;
+  --fonte-principal: 'cursive';
+  --fonte-secundaria: 'Georgia', serif;
+  --espaceamento-secao: 60px 40px;
+  --borda-arredondada: 12px;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--fonte-secundaria);
+  color: var(--cor-texto);
+  background-color: var(--cor-fundo);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: var(--fonte-principal);
+  color: var(--cor-principal);
+  margin-bottom: 10px;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+/*cabeçalho (flexbox)*/
+
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: var(--cor-principal);
+  color: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.275);
+}
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--fonte-principal);
+}
+.menu {
+  display: flex;
+  gap: 25px;
+}
+
+/*pseudo-classe :hover + transição*/
+    .menu a{
+        transition: color 0.3s ease;
+    }
+    .menu a:hover{
+        color: aqua;
+    }
+
+/*hero banner principal*/
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(to bottom, var(--cor-principal), var(--cor-secundaria), var(--cor-fundo));
+}
+.hero h1 {
+    font-size: 2.2em;
+    margin-bottom: 20px;
+    margin-top: 100px;
+}
+.botao{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: var(--cor-principal);
+    color: white;
+    border: none;
+    border-radius: var(--borda-arredondada);
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+.botao:hover {
+    background-color: var(--cor-principal-escuro);
+    color: var(--cor-secundaria);
+    cursor: pointer;
+    transform: scale(1.05);
+}
+.produtos{
+    padding: var(--espaceamento-secao);
+    text-align: center;
+}
+.grid-produtos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+.card{
+    background-color: var(--cor-branco);
+    
+}
