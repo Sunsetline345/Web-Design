@@ -4,7 +4,7 @@
 
 const nomeDoce = "pudim"; // string
 const precoDoce = 15.99 ; // number
-const disponivel = true; // boolean
+const disponivel = false; // boolean
 
 console.log(nomeDoce, precoDoce, disponivel);
 
